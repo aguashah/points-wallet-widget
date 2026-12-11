@@ -1,5 +1,7 @@
 # 💰 WALLET//Ð — points wallet
 
+**▶ [Play / try it live in your browser](https://slicingreaper.github.io/widgets/?w=doubloons)**: the real widget code, no install.
+
 ![macOS](https://img.shields.io/badge/macOS-Übersicht-3ef0ff?style=flat-square&logo=apple&logoColor=white&labelColor=040914) ![Vibecoded](https://img.shields.io/badge/vibecoded-with%20Claude-ff5ad9?style=flat-square&labelColor=040914)
 
 A personal points system on your desktop. **Earn** points (Ð) for things you want to do more of, **spend** them on rewards, and **lock** some in a vault so they're saved, not spent.
