@@ -1,5 +1,5 @@
 // WALLET//Ð — points wallet for Übersicht (standalone: no Obsidian needed)
-// Install: double-click install.command in this repo (https://github.com/SlicingReaper/points-wallet-widget).
+// Install: double-click install.command in this repo (https://github.com/aguashah/points-wallet-widget).
 // Backend: ~/Library/Application Support/STUDYTERM/standalone/bin/wallet.py · data: …/standalone/data/wallet.json
 //
 //   Earn points for things you want to do more of, spend them on rewards. Tap the bottom line, type, ⏎:
